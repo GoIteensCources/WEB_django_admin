@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">        
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Index</title>
+</head>
+
+<body>
+    <h1>Welcome to the Blog Index Page</h1>
+    <h2>Articles List:</h2>
+    
+    {% for article in articles %}
+        <div>
+            {{ article }}
+            <h3>{{ article.title }}</h3>
+            <p>Author: {{ article.author.name }}</p>
+            <p>Views: {{ article.views }}</p>
+            <p>Published: {{ article.published }}</p>
+            <p>Created at: {{ article.created_at }}</p>
+        </div>
+    {% endfor %}
+
+</body>
+
+</html>
